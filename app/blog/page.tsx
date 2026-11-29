@@ -212,6 +212,13 @@ const posts = [
     date: "2026-11-26",
     category: "AI News",
   },
+  {
+    slug: "ai-news-roundup-2026-11-29",
+    title: "AI News Roundup: Google's MCP Mandate, the OpenAI–Apple Legal War & Anthropic's Sabotage Denial",
+    excerpt: "Google forces AI agents onto MCP servers for Workspace access from February 2027, OpenAI countersues Apple over trade secrets, and Anthropic denies claims that Claude sabotages long tasks.",
+    date: "2026-11-29",
+    category: "AI News",
+  },
 ];
 
 import Nav from "@/components/Nav";
