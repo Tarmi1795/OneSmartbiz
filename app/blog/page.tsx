@@ -219,6 +219,13 @@ const posts = [
     date: "2026-11-29",
     category: "AI News",
   },
+  {
+    slug: "ai-news-roundup-2026-12-02",
+    title: "AI News Roundup: Anthropic's Frontier Pause, 300K Chips for Qatar & Amazon's Open-Weights Push",
+    excerpt: "Anthropic voluntarily pauses frontier pretraining for six weeks as OpenAI echoes the call, the US approves 300,000 advanced AI chips for Qatar, Amazon ships the new leading US open-weights model Ergo, and agent hardware and guardrails hit the market.",
+    date: "2026-12-02",
+    category: "AI News",
+  },
 ];
 
 import Nav from "@/components/Nav";
