@@ -226,6 +226,13 @@ const posts = [
     date: "2026-12-02",
     category: "AI News",
   },
+  {
+    slug: "ai-news-roundup-2026-12-05",
+    title: "AI News Roundup: The Encryption Scare, Dots for Everyone & Nvidia's Reporting Crisis",
+    excerpt: "Eight tech giants jointly urge post-quantum encryption migration as Bitcoin crashes on AI-cracks-crypto fears, OpenAI brings proactive Dots agents to every ChatGPT Plus user worldwide, and Nvidia misses a financial filing for the first time since 2006.",
+    date: "2026-12-05",
+    category: "AI News",
+  },
 ];
 
 import Nav from "@/components/Nav";
