@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "FAQ — Frequently Asked Questions | One Smart Biz Qatar",
   description:
-    "Find answers to common questions about One Smart Biz services, pricing, timelines, web development, video production, and financial solutions in Doha, Qatar.",
+    "Find answers to common questions about One Smart Biz services, pricing, timelines, web development, video production, and AI automation in Doha, Qatar.",
   keywords:
     "faq, frequently asked questions, one smart biz, web development qatar, digital agency doha, pricing, video production qatar",
   openGraph: {

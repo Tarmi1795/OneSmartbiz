@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Website & App Pricing Calculator Qatar | One Smart Biz",
     description:
-      "Instant transparent project pricing estimates in QAR for web, mobile apps, video production, and business setup in Qatar.",
+      "Instant transparent project pricing estimates in QAR for web, mobile apps, video production, and AI automation in Qatar.",
     url: "https://www.onesmartbiz.pro/calculator",
     siteName: "One Smart Biz",
     locale: "en_QA",

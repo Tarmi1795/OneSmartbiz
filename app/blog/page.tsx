@@ -4,16 +4,16 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Blog & Insights | Tech & Business in Qatar | One Smart Biz",
   description:
-    "Expert articles on web development, video production, SEO, and financial automation for modern businesses in Qatar and the GCC region.",
+    "Expert articles on web development, video production, SEO, and AI automation for modern businesses in Qatar and the GCC region.",
   keywords:
-    "qatar business blog, digital marketing qatar, technology doha, web development tips, business setup qatar",
+    "qatar business blog, digital marketing qatar, technology doha, web development tips, ai automation qatar",
   alternates: {
     canonical: "https://www.onesmartbiz.pro/blog",
   },
   openGraph: {
     title: "Blog & Insights | Tech & Business in Qatar | One Smart Biz",
     description:
-      "Expert articles on web development, video production, SEO, and financial automation for modern businesses in Qatar and the GCC region.",
+      "Expert articles on web development, video production, SEO, and AI automation for modern businesses in Qatar and the GCC region.",
     url: "https://www.onesmartbiz.pro/blog",
     siteName: "One Smart Biz",
     locale: "en_QA",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Blog & Insights | Tech & Business in Qatar | One Smart Biz",
     description:
-      "Expert articles on web development, video production, SEO, and financial automation for modern businesses in Qatar.",
+      "Expert articles on web development, video production, SEO, and AI automation for modern businesses in Qatar.",
     images: ["https://iili.io/qN7uhLF.png"],
   },
 };
@@ -50,13 +50,6 @@ const posts = [
     excerpt: "How Qatar businesses are using professional video production and VFX to dominate social media. Costs, formats, and proven strategies.",
     date: "2026-04-01",
     category: "Multimedia",
-  },
-  {
-    slug: "financial-automation-qatar-business",
-    title: "Financial Automation for Qatar Businesses: Save 20+ Hours Per Month",
-    excerpt: "How Qatar companies are automating invoice processing, bookkeeping, and VAT compliance to cut costs by 80%.",
-    date: "2026-04-01",
-    category: "Financial Services",
   },
   {
     slug: "start-business-qatar-step-by-step",

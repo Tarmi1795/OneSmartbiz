@@ -13,7 +13,7 @@ const testimonialsData: Testimonial[] = [
     name: "Khalid Al-Mansoori",
     title: "CEO — Al-Mansoori Retail Group",
     quote:
-      "One Smart Biz transformed our entire digital presence in under 3 months. The new platform drives 4x the lead volume of our previous site. Their financial modeling also gave us the clarity to greenlight our 6th location.",
+      "One Smart Biz transformed our entire digital presence in under 3 months. The new platform drives 4x the lead volume of our previous site. Their AI automation also gave us the clarity to greenlight our 6th location.",
     avatarSrc: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&auto=format&fit=crop&q=60",
     rating: 5.0,
   },
@@ -35,9 +35,9 @@ const testimonialsData: Testimonial[] = [
   },
   {
     name: "Rania Habib",
-    title: "CFO — Horizon Logistics Qatar",
+    title: "COO — Horizon Logistics Qatar",
     quote:
-      "Their Financial Hub team dissected our cost structure and found inefficiencies we'd missed for years. Combined with the new analytics dashboard, we cut operating costs by 18% in Q1. Exceptional ROI.",
+      "Their automation team dissected our workflow bottlenecks and found inefficiencies we'd missed for years. Combined with the new AI-powered analytics dashboard, we cut operating costs by 18% in Q1. Exceptional ROI.",
     avatarSrc: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&auto=format&fit=crop&q=60",
     rating: 4.9,
   },

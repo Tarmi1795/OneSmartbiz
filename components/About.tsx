@@ -60,7 +60,7 @@ export default function About() {
                 One Smart Biz is a premier high-performance digital collective in Doha, Qatar, dedicated to redefining the intersection of technology, creative art, and business intelligence. We curate immersive digital experiences that resonate at the speed of the modern web across the GCC.
               </p>
               <p>
-                Our strategic approach integrates next-gen web engineering and VFX-grade multimedia production with automated financial intelligence, creating high-conversion ecosystems for visionary brands.
+                Our strategic approach integrates next-gen web engineering and VFX-grade multimedia production with governed AI automation, creating high-conversion ecosystems for visionary brands.
               </p>
             </div>
 

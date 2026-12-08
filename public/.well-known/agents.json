@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "name": "One Smart Biz",
-  "description": "One Smart Biz is a Doha, Qatar digital consultancy providing web and app development, multimedia and VFX production, social media management, AI automation, financial services, visa assistance, and business formation support for Qatar and GCC businesses.",
+  "description": "One Smart Biz is a Doha, Qatar digital consultancy providing web and app development, multimedia and VFX production, social media management, and AI automation with corporate-safe agentic applications for Qatar and GCC businesses.",
   "url": "https://www.onesmartbiz.pro",
   "logo": "https://www.onesmartbiz.pro/logo.png",
   "contact": {
@@ -43,7 +43,7 @@
     },
     {
       "name": "read_business_articles",
-      "description": "Browse articles about web development, SEO, video production, automation, and business setup.",
+      "description": "Browse articles about web development, SEO, video production, and AI automation.",
       "url": "https://www.onesmartbiz.pro/blog",
       "method": "GET"
     },

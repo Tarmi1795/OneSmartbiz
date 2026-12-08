@@ -7,7 +7,6 @@ import { serviceCatalog } from "@/lib/services";
 const blogRoutes = [
   "web-development-doha-guide-2026",
   "video-production-qatar-social-media",
-  "financial-automation-qatar-business",
   "start-business-qatar-step-by-step",
   "seo-company-qatar-what-to-look-for",
   "best-website-design-companies-qatar-2026",

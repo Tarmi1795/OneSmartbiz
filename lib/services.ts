@@ -228,7 +228,7 @@ export const serviceCatalog: ServiceData[] = [
       {
         title: "Complex ideas made simple",
         description:
-          "Motion graphics and explainers turn technical or financial messages into digestible stories.",
+          "Motion graphics and explainers turn technical or complex messages into digestible stories.",
       },
     ],
     process: [

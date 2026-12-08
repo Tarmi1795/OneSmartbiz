@@ -43,7 +43,7 @@ export function BlogListingClient({ posts }: { posts: Post[] }) {
           Digital <span className="text-cyan-500">Insights</span>
         </h1>
         <p className="text-gray-400 text-lg max-w-2xl leading-relaxed">
-          Deciphering the digital landscape of Qatar. Expert guides on performance engineering, multimedia storytelling, and structural financial automation.
+          Deciphering the digital landscape of Qatar. Expert guides on performance engineering, multimedia storytelling, and AI automation.
         </p>
       </motion.div>
 
