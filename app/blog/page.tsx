@@ -233,6 +233,13 @@ const posts = [
     date: "2026-12-05",
     category: "AI News",
   },
+  {
+    slug: "ai-news-roundup-2026-12-08",
+    title: "AI News Roundup: The P-256 Backstory, an Agent Context Consortium & Unproven Theorems",
+    excerpt: "The NYT reveals how Anthropic's October cryptography discovery and OpenAI's replication alarmed Washington, Nvidia Microsoft OpenAI and Notion form an agent interoperability consortium, and Anthropic's mathematician claims the abc conjecture — with proofs still pending.",
+    date: "2026-12-08",
+    category: "AI News",
+  },
 ];
 
 import Nav from "@/components/Nav";
