@@ -7,23 +7,23 @@ import Footer from "@/components/Footer";
 import { serviceCatalog } from "@/lib/services";
 
 export const metadata: Metadata = {
-  title: "Services in Qatar | Digital, Social, AI, Finance & Setup | One Smart Biz",
+  title: "Services in Qatar | Web, Multimedia, Social & AI Automation | One Smart Biz",
   description:
-    "Explore One Smart Biz services in Qatar: web development, multimedia and VFX, social media management, AI automation, financial services, visa assistance, and business formation support.",
+    "Explore One Smart Biz services in Qatar: web and app development, multimedia and VFX, social media management, and AI automation with corporate-safe agentic applications.",
   keywords:
-    "business services qatar, digital agency doha, social media management qatar, AI automation qatar, visa assistance qatar, business formation qatar, financial services qatar, web development doha",
+    "business services qatar, digital agency doha, social media management qatar, AI automation qatar, agentic ai doha, web development doha, multimedia vfx qatar",
   alternates: {
     canonical: "https://www.onesmartbiz.pro/services",
   },
   openGraph: {
     title: "One Smart Biz Services | Qatar Business and Digital Solutions",
     description:
-      "Digital, social, AI, financial, immigration, and company setup services for Qatar and GCC businesses.",
+      "Web engineering, multimedia, social media, and AI automation services for Qatar and GCC businesses.",
     url: "https://www.onesmartbiz.pro/services",
     type: "website",
     images: [
       {
-        url: "https://www.onesmartbiz.pro/services/business-formation.webp",
+        url: "https://www.onesmartbiz.pro/services/web-app-development-osb.webp",
         width: 1200,
         height: 900,
         alt: "One Smart Biz service portfolio",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 };
 
 const portfolioStats = [
-  { value: "7", label: "Core service tracks" },
+  { value: "4", label: "Core service tracks" },
   { value: "150+", label: "Projects and engagements" },
   { value: "<24h", label: "Typical response" },
   { value: "GCC", label: "Regional delivery context" },
@@ -52,7 +52,7 @@ export default function ServicesPage() {
       <main className="min-h-screen bg-[#07070b] text-white">
         <section className="relative min-h-[72vh] overflow-hidden pt-28">
           <Image
-            src="/services/business-formation.webp"
+            src="/services/web-app-development-osb.webp"
             alt="One Smart Biz services overview"
             fill
             priority
@@ -75,8 +75,8 @@ export default function ServicesPage() {
                 Business services built for serious growth.
               </h1>
               <p className="mt-7 max-w-3xl text-base leading-8 text-white/72 md:text-xl">
-                Digital, social, AI, financial, immigration, and company setup
-                support under one coordinated partner. Choose a focused service or combine
+                Web engineering, multimedia, social media, and AI automation
+                under one coordinated partner. Choose a focused service or combine
                 tracks into a launch-ready growth system.
               </p>
               <div className="mt-9 flex flex-col gap-4 sm:flex-row">
@@ -224,7 +224,7 @@ export default function ServicesPage() {
                   Need more than one service?
                 </h2>
                 <p className="mt-6 text-base leading-8 text-white/62">
-                  The strongest engagements combine setup, compliance, digital
+                  The strongest engagements combine AI automation, digital
                   launch, and growth assets into one coordinated roadmap. We can
                   scope a single service or build a staged plan across multiple
                   teams.
@@ -232,10 +232,10 @@ export default function ServicesPage() {
               </div>
               <div className="grid gap-4 md:grid-cols-2">
                 {[
-                  "Formation plus visa support",
-                  "Company setup plus website launch",
-                  "Finance setup plus reporting automation",
-                  "Brand campaign plus conversion landing page",
+                  "AI automation plus workflow dashboards",
+                  "Corporate website plus conversion landing pages",
+                  "E-commerce build plus product video campaign",
+                  "Brand campaign plus social media management",
                 ].map((item) => (
                   <div key={item} className="border border-white/10 bg-white/[0.025] p-6">
                     <CheckCircle2

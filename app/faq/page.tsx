@@ -12,8 +12,6 @@ const faqCategories = [
   { id: "social", label: "Social" },
   { id: "automation", label: "AI & Automation" },
   { id: "media", label: "Multimedia" },
-  { id: "finance", label: "Finance" },
-  { id: "setup", label: "Visa & Setup" },
   { id: "general", label: "General" },
 ];
 
@@ -22,13 +20,13 @@ const faqs = [
     category: "general",
     question: "What digital services does One Smart Biz offer in Qatar?",
     answer:
-      "We provide seven core service areas: Web & App Development, Multimedia & VFX Production, Social Media Management, AI & Automation Services, Financial Services, VISA Assistance, and Business Formation. All services are tailored specifically for Qatar's business and regulatory landscape.",
+      "We provide four core service areas: Web & App Development, Multimedia & VFX Production, Social Media Management, and AI & Automation Services including corporate-safe agentic applications. All services are tailored specifically for Qatar's business and regulatory landscape.",
   },
   {
     category: "general",
     question: "What makes One Smart Biz different from other digital agencies in Qatar?",
     answer:
-      "We combine engineering, creative, social media, AI automation, financial, visa, and company setup services under one roof - eliminating the need for multiple vendors. Our projects deliver sub-1.2s load times, 98/100 SEO scores, and we've completed 150+ projects with a 98% client satisfaction rate.",
+      "We combine engineering, creative production, social media, and AI automation under one roof - eliminating the need for multiple vendors. Our projects deliver sub-1.2s load times, 98/100 SEO scores, and we've completed 150+ projects with a 98% client satisfaction rate.",
   },
   {
     category: "general",
@@ -97,34 +95,10 @@ const faqs = [
       "We build practical AI assistants, workflow automations, dashboards, CRM handoffs, lead intake systems, document workflows, reporting automations, and integrations that reduce repetitive manual work.",
   },
   {
-    category: "finance",
-    question: "Does One Smart Biz provide financial services for Qatar companies?",
-    answer:
-      "Yes. We offer comprehensive financial services including audit preparation, financial statement generation, bookkeeping, tax filing assistance, and financial automation - all compliant with Qatar's MOCI, QFC, and QCB regulatory requirements.",
-  },
-  {
-    category: "finance",
-    question: "Can you automate our company's financial workflows?",
-    answer:
-      "Absolutely. We build custom financial automation systems including automated invoicing, expense tracking, recurring transaction engines, accounts payable/receivable management, and real-time financial dashboards. Our systems integrate with popular accounting platforms and can reduce manual bookkeeping work by up to 80%.",
-  },
-  {
-    category: "finance",
+    category: "automation",
     question: "What is the AI Business Advisor tool?",
     answer:
       "Our AI Business Advisor is a proprietary tool powered by Google Gemini that provides automated business analysis, market insights, and strategic recommendations based on the data you input. It's available for free on our website. Please note that results are for informational purposes only and should not replace professional financial advice.",
-  },
-  {
-    category: "setup",
-    question: "Do you provide visa assistance in Qatar?",
-    answer:
-      "Yes. We support founders, employees, and business teams with visa readiness checklists, document review, application coordination, renewal planning, and business mobility support. We cannot guarantee government approval, but we help reduce avoidable delays by making the file complete and organized.",
-  },
-  {
-    category: "setup",
-    question: "Can you help with business formation and company setup?",
-    answer:
-      "Yes. We help compare setup routes, organize documents, prepare licensing checklists, coordinate company formation steps, and connect setup with visa, finance, website, and launch priorities.",
   },
   {
     category: "general",

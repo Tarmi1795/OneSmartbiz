@@ -1105,12 +1105,6 @@ export default async function BlogPost({ params }: Props) {
               <Link href="/services/multimedia-vfx" className="text-xs px-3 py-1.5 rounded-full border border-gray-800 hover:border-[#ff00ff] text-gray-300 hover:text-white transition-colors">
                 Multimedia & VFX
               </Link>
-              <Link href="/services/financial-services" className="text-xs px-3 py-1.5 rounded-full border border-gray-800 hover:border-[#00d4ff] text-gray-300 hover:text-white transition-colors">
-                Financial Services
-              </Link>
-              <Link href="/services/business-formation" className="text-xs px-3 py-1.5 rounded-full border border-gray-800 hover:border-[#00ff88] text-gray-300 hover:text-white transition-colors">
-                Business Formation
-              </Link>
             </div>
           </div>
         </div>

@@ -37,8 +37,8 @@ export const metadata: Metadata = {
     template: "%s | One Smart Biz",
   },
   description:
-    "One Smart Biz builds AI automation and corporate-safe agentic applications for enterprises in Doha, Qatar — governed AI agents, web engineering, multimedia, and financial automation.",
-  keywords: "ai automation qatar, agentic ai doha, enterprise ai agents qatar, corporate ai solutions doha, ai company qatar, web development qatar, multimedia vfx, financial automation, GCC digital transformation",
+    "One Smart Biz builds AI automation and corporate-safe agentic applications for enterprises in Doha, Qatar — governed AI agents, web engineering, multimedia production, and social media growth.",
+  keywords: "ai automation qatar, agentic ai doha, enterprise ai agents qatar, corporate ai solutions doha, ai company qatar, web development qatar, multimedia vfx, social media management qatar, GCC digital transformation",
   icons: {
     icon: [
       { url: "/favicon.png", sizes: "32x32", type: "image/png" },
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "AI Automation & Agentic AI Solutions in Doha, Qatar | One Smart Biz",
-    description: "AI automation and corporate-safe agentic applications for modern enterprises — governed AI agents, web engineering, multimedia, and financial automation.",
+    description: "AI automation and corporate-safe agentic applications for modern enterprises — governed AI agents, web engineering, multimedia production, and social media growth.",
     url: "https://www.onesmartbiz.pro",
     siteName: "One Smart Biz",
     images: [
@@ -112,7 +112,7 @@ export default function RootLayout({
               "@id": "https://www.onesmartbiz.pro/#website",
               "name": "One Smart Biz",
               "url": "https://www.onesmartbiz.pro",
-              "description": "AI automation and corporate-safe agentic applications, web engineering, multimedia and financial automation for enterprises in Doha, Qatar.",
+              "description": "AI automation and corporate-safe agentic applications, web engineering, multimedia production and social media for enterprises in Doha, Qatar.",
               "publisher": {
                 "@id": "https://www.onesmartbiz.pro/#organization"
               },
@@ -130,7 +130,7 @@ export default function RootLayout({
               "@id": "https://www.onesmartbiz.pro/#organization",
               "name": "One Smart Biz",
               "alternateName": "OSB",
-              "description": "Strategic digital solutions for modern businesses in Qatar and the GCC. High-performance web engineering, multimedia production, and financial intelligence.",
+              "description": "AI automation and digital solutions for modern businesses in Qatar and the GCC. High-performance web engineering, multimedia production, social media, and corporate-safe agentic AI applications.",
               "url": "https://www.onesmartbiz.pro",
               "logo": "https://www.onesmartbiz.pro/logo.png",
               "image": "https://iili.io/qN7uhLF.png",
@@ -192,30 +192,6 @@ export default function RootLayout({
                       "name": "AI & Automation Services",
                       "description": "AI assistants, workflow automation, dashboards, integrations, and operational process improvement."
                     }
-                  },
-                  {
-                    "@type": "Offer",
-                    "itemOffered": {
-                      "@type": "Service",
-                      "name": "Financial Services",
-                      "description": "Audit, Automation, Financial Statements, Bookkeeping, and Tax Filing for Qatar businesses."
-                    }
-                  },
-                  {
-                    "@type": "Offer",
-                    "itemOffered": {
-                      "@type": "Service",
-                      "name": "VISA Assistance",
-                      "description": "Visa assistance and documentation support for Qatar founders, employees, and business mobility."
-                    }
-                  },
-                  {
-                    "@type": "Offer",
-                    "itemOffered": {
-                      "@type": "Service",
-                      "name": "Business Formation and Setup",
-                      "description": "Company formation, licensing, documentation, and setup guidance for businesses launching in Qatar."
-                    }
                   }
                 ]
               },
@@ -240,7 +216,7 @@ export default function RootLayout({
                   "name": "What digital services does One Smart Biz offer in Qatar?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "We provide seven core service areas: Web & App Development, Multimedia & VFX Production, Social Media Management, AI & Automation Services, Financial Services, VISA Assistance, and Business Formation and Setup. All services are tailored specifically for Qatar's business and regulatory landscape."
+                    "text": "We provide four core service areas: Web & App Development, Multimedia & VFX Production, Social Media Management, and AI & Automation Services including corporate-safe agentic applications. All services are tailored specifically for Qatar's business and regulatory landscape."
                   }
                 },
                 {
@@ -248,7 +224,7 @@ export default function RootLayout({
                   "name": "What makes One Smart Biz different from other digital agencies in Qatar?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "We combine engineering, creative, financial, visa, and business setup services under one roof. Our projects deliver sub-1.2s load times, 98/100 SEO scores, and we've completed 150+ projects with a 98% client satisfaction rate. We also offer proprietary AI-powered business analysis tools."
+                    "text": "We combine engineering, creative production, social media, and AI automation services under one roof. Our projects deliver sub-1.2s load times, 98/100 SEO scores, and we've completed 150+ projects with a 98% client satisfaction rate. We also offer proprietary AI-powered business analysis tools."
                   }
                 },
                 {
@@ -329,38 +305,6 @@ export default function RootLayout({
                   "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "We build practical AI assistants, workflow automations, dashboards, CRM handoffs, lead intake systems, document workflows, reporting automations, and integrations that reduce repetitive manual work."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "Does One Smart Biz provide financial services for Qatar companies?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. We offer audit preparation, financial statement generation, bookkeeping, tax filing assistance, and financial automation - all compliant with Qatar's MOCI, QFC, and QCB regulatory requirements."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "Can you automate our company's financial workflows?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. We build custom financial automation including automated invoicing, expense tracking, recurring transaction engines, AP/AR management, and real-time dashboards that can reduce manual bookkeeping by up to 80%."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "Do you provide visa assistance in Qatar?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. We support founders, employees, and business teams with visa readiness checklists, document review, coordination, renewal planning, and business mobility support."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "Can you help with business formation and company setup?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. We help compare setup routes, organize documents, prepare licensing checklists, coordinate company formation steps, and connect setup with visa, finance, website, and launch priorities."
                   }
                 },
                 {

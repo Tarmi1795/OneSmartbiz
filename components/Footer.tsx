@@ -61,7 +61,7 @@ export default function Footer() {
               </div>
             </div>
             <p className="font-mono text-xs text-[#555] leading-relaxed mb-6" style={{ fontFamily: "var(--font-sans), sans-serif" }}>
-              Transforming businesses through digital platforms, multimedia, finance, visa support, and company setup.
+              Transforming businesses through AI automation, digital platforms, multimedia, and social growth.
             </p>
             <div className="flex items-center gap-3">
               {socialLinks.map((s) => (

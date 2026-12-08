@@ -99,7 +99,7 @@ export default function Hero() {
                 One Smart Biz delivers AI automation and corporate-safe agentic
                 applications for modern enterprises in Doha, Qatar — governed AI
                 agents that work alongside your teams, backed by high-performance
-                web engineering, multimedia production, and financial automation.
+                web engineering, multimedia production, and social media growth.
                 <span
                   ref={cursorRef}
                   className="ml-1 inline-block h-4 w-2 align-middle bg-[#00ff88]"

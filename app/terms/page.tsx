@@ -71,9 +71,6 @@ export default function TermsPage() {
                 <li><strong className="text-white">Multimedia & VFX:</strong> Video production, motion graphics, and visual effects</li>
                 <li><strong className="text-white">Social Media Management:</strong> Content calendars, branded posts, reels, campaign support, and reporting</li>
                 <li><strong className="text-white">AI & Automation Services:</strong> Workflow automation, AI assistants, dashboards, integrations, and process improvement</li>
-                <li><strong className="text-white">Financial Services:</strong> Audit, bookkeeping, tax filing, and financial consulting</li>
-                <li><strong className="text-white">VISA Assistance:</strong> Visa readiness, document review, coordination, and renewal support</li>
-                <li><strong className="text-white">Business Formation:</strong> Company setup guidance, licensing support, and launch planning</li>
                 <li><strong className="text-white">Business Consulting:</strong> Strategic digital advisory and AI-powered business analysis</li>
               </ul>
             </section>
