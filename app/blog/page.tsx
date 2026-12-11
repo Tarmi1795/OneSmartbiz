@@ -233,6 +233,13 @@ const posts = [
     date: "2026-12-08",
     category: "AI News",
   },
+  {
+    slug: "ai-news-roundup-2026-12-11",
+    title: "AI News Roundup: Duet Goes Global, Nvidia's Ownership Gambit & Cracks in the Buildout",
+    excerpt: "Anthropic's ask-first Claude Duet agent exits its preview in 150+ countries, Nvidia proposes retaining ownership of AI systems in regional clouds after a bruising congressional hearing, and financing cracks appear in the AI datacenter buildout.",
+    date: "2026-12-11",
+    category: "AI News",
+  },
 ];
 
 import Nav from "@/components/Nav";
