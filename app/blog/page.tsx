@@ -240,6 +240,13 @@ const posts = [
     date: "2026-12-11",
     category: "AI News",
   },
+  {
+    slug: "ai-news-roundup-2026-12-14",
+    title: "AI News Roundup: OpenAI's Twelve Proofs, Banned Chips in Chinese Models & Tetris vs AI Hackers",
+    excerpt: "OpenAI answers the AI-math rivalry with twelve manuscripts including Lean-verified proofs, banned Nvidia Blackwell GPUs keep surfacing in Chinese models, and researchers cut AI hackers' attack success by 21% with an unexpected defense: video games.",
+    date: "2026-12-14",
+    category: "AI News",
+  },
 ];
 
 import Nav from "@/components/Nav";
