@@ -247,6 +247,13 @@ const posts = [
     date: "2026-12-14",
     category: "AI News",
   },
+  {
+    slug: "ai-news-roundup-2026-12-17",
+    title: "AI News Roundup: Google's $1B Settlement, Gemini Titanium & Meta's Video Crown",
+    excerpt: "Google pays the largest child-privacy settlement in FTC history over AI defaults, ships a cybersecurity model that found 100+ zero-days in 48 hours, loses the AI video crown to Meta's Muse Video 2, and Allstate puts 'AI-driven cyberattacks' in an SEC filing.",
+    date: "2026-12-17",
+    category: "AI News",
+  },
 ];
 
 import Nav from "@/components/Nav";
