@@ -35,7 +35,8 @@ const blogRoutes = [
   "ai-news-roundup-2026-12-08",
   "ai-news-roundup-2026-12-11",
   "ai-news-roundup-2026-12-14",
-  "ai-news-roundup-2026-12-17"
+  "ai-news-roundup-2026-12-17",
+  "ai-news-roundup-2026-12-20"
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

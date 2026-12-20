@@ -254,6 +254,13 @@ const posts = [
     date: "2026-12-17",
     category: "AI News",
   },
+  {
+    slug: "ai-news-roundup-2026-12-20",
+    title: "AI News Roundup: Anthropic Blocks Pretraining Research, Gemini Helium Lands & the AI Jobs Split",
+    excerpt: "Anthropic blocks research into its next Opus model's pretraining and draws fire from both sides, Google ships Gemini Helium — a successor to a model that is one month old — and hard data shows the AI job market splitting into winners and losers.",
+    date: "2026-12-20",
+    category: "AI News",
+  },
 ];
 
 import Nav from "@/components/Nav";
