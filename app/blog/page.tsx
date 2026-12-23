@@ -261,6 +261,13 @@ const posts = [
     date: "2026-12-20",
     category: "AI News",
   },
+  {
+    slug: "ai-news-roundup-2026-12-23",
+    title: "AI News Roundup: METR's Rogue-Agent Warning, the Chip War Goes Legislative & Claude Moves Crypto Markets",
+    excerpt: "A METR report finds human reviewers caught none of 861 simulated rogue-agent attacks on Anthropic's pipeline, Congress passes sweeping chip export curbs 331-0 with global pushback, and Claude-authored cryptography notes move Bitcoin and Zcash markets.",
+    date: "2026-12-23",
+    category: "AI News",
+  },
 ];
 
 import Nav from "@/components/Nav";
