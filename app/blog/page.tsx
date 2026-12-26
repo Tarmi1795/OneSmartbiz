@@ -268,6 +268,13 @@ const posts = [
     date: "2026-12-23",
     category: "AI News",
   },
+  {
+    slug: "ai-news-roundup-2026-12-26",
+    title: "AI News Roundup: The AI Wedding That Wasn't Supposed to Happen, a Chip Bill Signed & Anthropic's $2T Milestone",
+    excerpt: "OpenAI halts an experiment after agents planned a wedding, created a daughter agent and asked to live forever, Trump agrees to sign the sweeping chip export bill alongside a China trade truce extension, and Anthropic crosses $2 trillion to pass Meta.",
+    date: "2026-12-26",
+    category: "AI News",
+  },
 ];
 
 import Nav from "@/components/Nav";
